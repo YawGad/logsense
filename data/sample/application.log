@@ -1,0 +1,7 @@
+2026-12-23 10:00:01 ERROR database Database connection failed for user 102
+2026-12-23 10:00:05 ERROR database Database connection failed for user 205
+2026-12-23 10:01:10 WARNING api Request timeout at /api/users
+2026-12-23 10:02:00 CRITICAL database Database server unavailable
+2026-12-23 10:03:12 ERROR auth Invalid authentication token
+2026-12-23 10:04:20 ERROR database Database connection failed for user 301
+2026-12-23 10:05:00 WARNING api Request timeout at /api/orders
